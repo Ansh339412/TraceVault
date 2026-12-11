@@ -2,6 +2,18 @@
 
 **Production-Grade Personal Communication Archive & Digital Evidence Preservation System for Windows 11**
 
+## Download for Windows 11
+
+Download the self-contained installer from the **[Latest GitHub Release (v1.0.0)](https://github.com/Ansh339412/TraceVault/releases/latest)**:
+
+- **Recommended (`.exe` installer)**: `TraceVault_1.0.0_x64-setup.exe`
+- **Enterprise / MSI (`.msi` installer)**: `TraceVault_1.0.0_x64_en-US.msi`
+- **Checksums**: `SHA256SUMS.txt`
+
+> **Note on Windows SmartScreen**: Because this open-source release is not signed with a commercial Authenticode certificate, Windows SmartScreen may display an unrecognized app prompt on first run. Click **More info → Run anyway** after verifying the file's SHA-256 checksum against `SHA256SUMS.txt`.
+
+---
+
 TraceVault is an offline-first, zero-knowledge Windows desktop application built with **Tauri 2**, **Rust**, **React + TypeScript**, **SQLCipher**, **Argon2id**, and **XChaCha20-Poly1305**. It privately archives user-provided official **WhatsApp** and **Instagram** exports, preserves original files byte-for-byte in encrypted storage, maintains cryptographic integrity manifests and hash-chained audit logs, and generates formal PDF evidence reports.
 
 > **Privacy & Provenance Principle**
