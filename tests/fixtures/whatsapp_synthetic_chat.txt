@@ -1,0 +1,6 @@
+12/05/2024, 09:00 - Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+12/05/2024, 09:01 - Synthetic Alice: Good morning! Confirming the synthetic project handoff at 10:00 AM.
+Second line with Unicode check: café 🚀
+12/05/2024, 09:03 - Synthetic Bob: Received! Attaching the draft specification now.
+[12/05/2024, 09:04:15] Synthetic Bob: <attached: synthetic_spec.pdf>
+12/05/2024, 09:05 - Synthetic Alice: <Media omitted>

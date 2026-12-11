@@ -1,0 +1,25 @@
+{
+  "participants": [
+    { "name": "Synthetic Carol" },
+    { "name": "Synthetic Dave" }
+  ],
+  "title": "Synthetic Carol",
+  "thread_path": "inbox/synthetic_carol_001",
+  "messages": [
+    {
+      "sender_name": "Synthetic Carol",
+      "timestamp_ms": 1715504520000,
+      "content": "Here is the public reel reference for our synthetic archive test.",
+      "share": {
+        "link": "https://www.instagram.com/reel/SYNTHETIC_DEMO_001/",
+        "original_content_owner": "synthetic_creator",
+        "share_text": "Synthetic reel caption"
+      }
+    },
+    {
+      "sender_name": "Synthetic Dave",
+      "timestamp_ms": 1715504400000,
+      "content": "Testing UTF-8 emoji preservation \u00f0\u009f\u0094\u0092"
+    }
+  ]
+}

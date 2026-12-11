@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/bin/
+
+# Local TraceVault runtime data (NEVER commit vault data or keys)
+.staging/
+TraceVault/
+*.db.enc
+*.orig.enc
+*.media.enc
+key_header.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
